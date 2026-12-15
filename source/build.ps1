@@ -1,0 +1,2 @@
+﻿Set-Location $PSScriptRoot
+$cc="$env:windir\Microsoft.NET\Framework64\v4.0.30319\csc.exe"; & $cc /nologo /unsafe /target:winexe /platform:x64 /optimize+ /codepage:65001 /r:System.IO.Compression.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Management.dll /resource:mp4box.js,mp4box.js /resource:browser.html,browser.html /resource:unlock.html,unlock.html /win32icon:熙俊快传.ico /out:QuickShare.exe App.cs
