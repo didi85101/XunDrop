@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><UseAppHost>false</UseAppHost><AllowUnsafeBlocks>true</AllowUnsafeBlocks><GenerateAssemblyInfo>false</GenerateAssemblyInfo><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><EmbeddedResource Include="browser.html;mp4box.js;unlock.html"><LogicalName>%(Filename)%(Extension)</LogicalName></EmbeddedResource></ItemGroup>
+<ItemGroup><EmbeddedResource Include="../downloads/XunDrop-Windows-3.0.2-Pro.exe" LogicalName="XunDrop-Windows-3.0.2-Pro.exe" /></ItemGroup>
+</Project>
